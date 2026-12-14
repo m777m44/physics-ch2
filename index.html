@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معسكر الفصل الثاني | الحث الكهرومغناطيسي — فيزياء السادس العلمي</title>
+<meta name="description" content="موقع دراسي متكامل بتنسيق الصبوري لمراجعة الفصل الثاني (الحث الكهرومغناطيسي) — فيزياء السادس العلمي — رموز، قوانين، ملاحظات، مسائل محلولة، اختبارات تفاعلية">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>⚡</text></svg>">
+<style>
+:root{
+  --bg:#0b1020; --bg2:#101736; --card:#141c3f; --card2:#1a2350;
+  --text:#eef2ff; --muted:#9aa7d0; --line:rgba(255,255,255,.08);
+  --p1:#7c5cff; --p2:#00d4ff; --p3:#ff5c8a; --p4:#ffd166; --p5:#3ddc97;
+  --grad:linear-gradient(135deg,#7c5cff,#00d4ff);
+  --grad2:linear-gradient(135deg,#ff5c8a,#ffd166);
+  --grad3:linear-gradient(135deg,#3ddc97,#00d4ff);
+  --shadow:0 20px 50px rgba(0,0,0,.45);
+  --r:22px;
+  --hl:#ffe9a8;
+}
+html[data-theme="light"]{
+  --bg:#f4f6ff; --bg2:#eaefff; --card:#ffffff; --card2:#f6f8ff;
+  --text:#141a33; --muted:#5b6690; --line:rgba(20,26,51,.09);
+  --shadow:0 16px 40px rgba(60,80,180,.14);
+  --hl:#fff3c4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;transition:background .4s,color .4s}
+::selection{background:var(--p1);color:#fff}
+#progress{position:fixed;top:0;right:0;height:4px;width:0;background:var(--grad);z-index:1000;border-radius:0 0 0 6px;transition:width .1s linear}
+#fx{position:fixed;inset:0;z-index:-1;opacity:.5}
+nav{
+  position:fixed;top:14px;right:50%;transform:translateX(50%);z-index:900;
+  display:flex;gap:4px;align-items:center;padding:8px 12px;border-radius:60px;
+  background:color-mix(in srgb,var(--card) 72%,transparent);backdrop-filter:blur(18px);
+  border:1px solid var(--line);box-shadow:var(--shadow);max-width:96vw;overflow-x:auto;scrollbar-width:none;
+}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--muted);text-decoration:none;font-size:.82rem;font-weight:700;padding:8px 13px;border-radius:40px;white-space:nowrap;transition:.25s}
+nav a:hover,nav a.active{color:#fff;background:var(--grad);box-shadow:0 6px 18px rgba(124,92,255,.4)}
+html[data-theme="light"] nav a:hover,html[data-theme="light"] nav a.active{color:#fff}
+.nav-btn{border:1px solid var(--line);background:var(--card2);color:var(--text);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:1rem;display:grid;place-items:center;transition:.25s;flex-shrink:0}
+.nav-btn:hover{transform:rotate(20deg) scale(1.1);border-color:var(--p2)}
+header{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 20px 60px;position:relative}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:50px;font-weight:700;font-size:.85rem;background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px);animation:fadeUp .8s .1s both}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:var(--p5);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(61,220,151,.15)}}
+h1{font-size:clamp(2.1rem,6vw,4.2rem);font-weight:900;line-height:1.35;margin:26px 0 10px;animation:fadeUp .8s .25s both}
+h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .grad2{background:var(--grad2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(1rem,2.4vw,1.3rem);color:var(--muted);max-width:720px;line-height:2;animation:fadeUp .8s .4s both}
+.hero-formula{margin:34px 0;padding:18px 40px;border-radius:var(--r);font-family:'Fira Code',monospace;font-size:clamp(1.2rem,3.5vw,1.9rem);font-weight:600;direction:ltr;background:color-mix(in srgb,var(--card) 75%,transparent);border:1px solid var(--line);box-shadow:var(--shadow);backdrop-filter:blur(12px);animation:fadeUp .8s .55s both,glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 40px rgba(124,92,255,.35),0 20px 50px rgba(0,0,0,.45)}}
+.hero-stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeUp .8s .7s both}
+.stat{background:color-mix(in srgb,var(--card) 75%,transparent);border:1px solid var(--line);border-radius:18px;padding:14px 26px;min-width:130px;backdrop-filter:blur(10px);transition:.3s}
+.stat:hover{transform:translateY(-6px);border-color:var(--p2)}
+.stat b{display:block;font-size:1.7rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.8rem;color:var(--muted);font-weight:700}
+.scroll-hint{position:absolute;bottom:26px;color:var(--muted);font-size:1.6rem;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+section{max-width:1150px;margin:0 auto;padding:90px 22px 30px}
+.sec-head{text-align:center;margin-bottom:48px}
+.sec-head .kicker{display:inline-block;padding:7px 18px;border-radius:50px;font-size:.8rem;font-weight:800;letter-spacing:.5px;color:#fff;background:var(--grad);box-shadow:0 8px 22px rgba(124,92,255,.35);margin-bottom:14px}
+.sec-head h2{font-size:clamp(1.7rem,4.5vw,2.6rem);font-weight:900}
+.sec-head p{color:var(--muted);margin-top:10px;max-width:640px;margin-inline:auto;line-height:1.9}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.grid{display:grid;gap:18px}
+.g-symbols{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.sym{position:relative;border-radius:var(--r);padding:24px 20px 20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);cursor:pointer;transition:.35s;overflow:hidden}
+.sym::before{content:'';position:absolute;inset-inline:0;top:0;height:5px;background:var(--c,var(--grad))}
+.sym:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.sym .glyph{font-family:'Fira Code',monospace;font-size:2.4rem;font-weight:600;direction:ltr;display:inline-block;width:70px;height:70px;line-height:70px;text-align:center;border-radius:20px;margin-bottom:14px;background:color-mix(in srgb,var(--pc,#7c5cff) 16%,transparent);color:var(--pc,#7c5cff);transition:.35s}
+.sym:hover .glyph{transform:scale(1.12) rotate(6deg)}
+.sym h3{font-size:1.15rem;font-weight:800;margin-bottom:6px}
+.sym .unit{display:inline-block;font-family:'Fira Code',monospace;font-size:.75rem;direction:ltr;padding:4px 12px;border-radius:30px;background:color-mix(in srgb,var(--pc,#7c5cff) 14%,transparent);color:var(--pc,#7c5cff);font-weight:600;margin-bottom:10px}
+.sym p{color:var(--muted);font-size:.9rem;line-height:1.9}
+.sym .law{margin-top:12px;padding:10px 14px;border-radius:14px;font-family:'Fira Code',monospace;direction:ltr;text-align:center;font-size:.95rem;background:var(--card2);border:1px dashed var(--line);font-weight:600}
+.sym .more{max-height:0;overflow:hidden;transition:max-height .45s ease;font-size:.85rem;color:var(--muted);line-height:2}
+.sym.open .more{max-height:400px}
+.sym .hint{display:block;text-align:center;margin-top:10px;font-size:.72rem;color:var(--muted);opacity:.7}
+.g-laws{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.law-card{border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;transition:.35s;position:relative}
+.law-card:hover{transform:translateY(-7px)}
+.law-card .top{padding:20px 22px 8px;display:flex;align-items:center;gap:12px}
+.law-card .num{width:42px;height:42px;flex-shrink:0;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:1.05rem;color:#fff;background:var(--c,var(--grad))}
+.law-card h3{font-size:1.08rem;font-weight:800}
+.law-card .formula{margin:12px 22px;padding:16px;border-radius:16px;text-align:center;direction:ltr;font-family:'Fira Code',monospace;font-size:1.25rem;font-weight:600;background:var(--card2);border:1px solid var(--line);position:relative}
+.law-card .formula .copy{position:absolute;top:8px;left:8px;border:none;background:transparent;color:var(--muted);cursor:pointer;font-size:.85rem;padding:5px 8px;border-radius:8px;opacity:0;transition:.25s}
+.law-card:hover .formula .copy{opacity:1}
+.law-card .formula .copy:hover{color:var(--p2);background:var(--line)}
+.law-card .desc{padding:4px 22px 20px;color:var(--muted);font-size:.9rem;line-height:2}
+.law-card .desc b{color:var(--text)}
+.g-notes{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.note{border-radius:6px 26px 6px 26px;padding:26px 22px;position:relative;box-shadow:var(--shadow);background:var(--nc,#ffd166);color:#1d1a05;transition:.35s;border:none}
+html[data-theme="light"] .note{color:#26220a}
+.note:nth-child(odd){transform:rotate(-1deg)}
+.note:nth-child(even){transform:rotate(1.2deg)}
+.note:hover{transform:rotate(0) translateY(-8px) scale(1.02)}
+.note::after{content:'★';position:absolute;top:12px;left:16px;font-size:1.2rem;opacity:.35}
+.note h3{font-weight:900;font-size:1.05rem;margin-bottom:10px;display:flex;gap:8px;align-items:center}
+.note p{font-size:.92rem;line-height:2;font-weight:500}
+.note .imp{display:inline-block;margin-top:10px;padding:3px 12px;border-radius:20px;background:rgba(0,0,0,.12);font-weight:800;font-size:.75rem}
+.note mark{background:rgba(0,0,0,.15);color:inherit;border-radius:5px;padding:1px 6px;font-weight:700}
+.topic{border-radius:calc(var(--r) + 6px);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;margin-bottom:26px}
+.topic .head{display:flex;align-items:center;gap:16px;padding:24px 26px;cursor:pointer;user-select:none;transition:.25s}
+.topic .head:hover{background:var(--card2)}
+.topic .head .icon{width:54px;height:54px;flex-shrink:0;border-radius:18px;display:grid;place-items:center;font-size:1.6rem;background:var(--c,var(--grad));box-shadow:0 10px 26px rgba(124,92,255,.35)}
+.topic .head h3{font-size:1.25rem;font-weight:900}
+.topic .head p{color:var(--muted);font-size:.85rem;margin-top:3px}
+.topic .head .chev{margin-inline-start:auto;font-size:1.2rem;transition:.4s;color:var(--muted)}
+.topic.open .head .chev{transform:rotate(180deg)}
+.topic .body{max-height:0;overflow:hidden;transition:max-height .6s ease}
+.topic.open .body{max-height:2600px}
+.topic .inner{padding:6px 26px 28px}
+.topic .inner h4{margin:18px 0 10px;font-size:1.02rem;font-weight:800;color:var(--p2);display:flex;align-items:center;gap:8px}
+.topic .inner h4::before{content:'';width:22px;height:4px;border-radius:4px;background:var(--c,var(--grad))}
+.topic .inner p,.topic .inner li{color:var(--muted);line-height:2.15;font-size:.95rem}
+.topic .inner ul{padding-inline-start:22px}
+.topic .inner li b{color:var(--text)}
+.topic .mini-formula{display:inline-block;font-family:'Fira Code',monospace;direction:ltr;background:var(--card2);border:1px dashed var(--line);padding:8px 18px;border-radius:12px;margin:6px 0;font-weight:600;font-size:1rem}
+mark{background:var(--hl);color:inherit;border-radius:5px;padding:1px 6px;font-weight:700}
+.tbl-wrap{overflow-x:auto;border-radius:18px;border:1px solid var(--line);margin-top:14px}
+table{width:100%;border-collapse:collapse;background:var(--card2);font-size:.92rem;min-width:560px}
+th,td{padding:13px 16px;text-align:right;border-bottom:1px solid var(--line)}
+th{background:color-mix(in srgb,var(--p1) 14%,transparent);font-weight:800;color:var(--text)}
+tr:hover td{background:color-mix(in srgb,var(--p2) 6%,transparent)}
+td .ltr{font-family:'Fira Code',monospace;direction:ltr;display:inline-block;font-weight:600}
+.g-calc{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.calc{border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);padding:24px;transition:.3s}
+.calc:hover{border-color:var(--p2)}
+.calc h3{font-weight:900;font-size:1.05rem;margin-bottom:4px;display:flex;gap:10px;align-items:center}
+.calc h3 .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--grad);font-size:1.1rem}
+.calc .flabel{font-size:.78rem;color:var(--muted);font-weight:700;margin:12px 0 5px;display:block}
+.calc input,.calc select{width:100%;padding:12px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--card2);color:var(--text);font-family:'Fira Code',monospace;font-size:1rem;direction:ltr;text-align:center;transition:.25s;outline:none}
+.calc input:focus,.calc select:focus{border-color:var(--p2);box-shadow:0 0 0 4px rgba(0,212,255,.12)}
+.calc .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.calc .res{margin-top:16px;padding:15px;border-radius:14px;text-align:center;font-weight:800;font-size:1.15rem;background:color-mix(in srgb,var(--p5) 12%,transparent);border:1px dashed var(--p5);color:var(--p5);min-height:54px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.calc .res small{font-weight:600;color:var(--muted)}
+.calc button.go{margin-top:14px;width:100%;padding:13px;border:none;border-radius:14px;background:var(--grad);color:#fff;font-family:inherit;font-weight:800;font-size:.95rem;cursor:pointer;transition:.25s}
+.calc button.go:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(124,92,255,.45)}
+.sol{border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;margin-bottom:20px}
+.sol .q{padding:22px 24px;cursor:pointer;display:flex;gap:14px;align-items:flex-start;transition:.25s}
+.sol .q:hover{background:var(--card2)}
+.sol .q .qn{width:36px;height:36px;flex-shrink:0;border-radius:12px;background:var(--grad2);color:#fff;display:grid;place-items:center;font-weight:900}
+.sol .q p{line-height:2;font-weight:600}
+.sol .q .chev{margin-inline-start:auto;color:var(--muted);transition:.4s;flex-shrink:0}
+.sol.open .q .chev{transform:rotate(180deg)}
+.sol .steps{max-height:0;overflow:hidden;transition:max-height .6s ease}
+.sol.open .steps{max-height:1400px}
+.sol .steps .inner{padding:4px 24px 26px;border-top:1px dashed var(--line)}
+.sol .step{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.93rem;line-height:2;color:var(--muted)}
+.sol .step:last-child{border:none}
+.sol .step .sn{width:26px;height:26px;flex-shrink:0;border-radius:9px;background:color-mix(in srgb,var(--p1) 18%,transparent);color:var(--p1);display:grid;place-items:center;font-weight:800;font-size:.8rem;margin-top:6px}
+.sol .step .fx{font-family:'Fira Code',monospace;direction:ltr;display:inline-block;background:var(--card2);padding:2px 10px;border-radius:8px;color:var(--p2);font-weight:600}
+.quiz-box{border-radius:calc(var(--r) + 8px);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);padding:34px 28px;max-width:780px;margin:0 auto;position:relative;overflow:hidden}
+.quiz-box::before{content:'';position:absolute;inset-inline:0;top:0;height:6px;background:var(--grad2)}
+.q-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:10px}
+.q-meta .qn-count{font-weight:800;color:var(--muted)}
+.q-bar{height:8px;border-radius:8px;background:var(--card2);overflow:hidden;flex:1;min-width:120px;margin-inline-start:14px}
+.q-bar i{display:block;height:100%;background:var(--grad);border-radius:8px;transition:width .4s}
+.quiz-q{font-size:1.15rem;font-weight:800;line-height:1.9;margin-bottom:20px}
+.quiz-opts{display:grid;gap:11px}
+.quiz-opts button{text-align:right;padding:15px 18px;border-radius:16px;border:1.5px solid var(--line);background:var(--card2);color:var(--text);font-family:inherit;font-size:.98rem;font-weight:600;cursor:pointer;transition:.25s;display:flex;gap:10px;align-items:center}
+.quiz-opts button .ol{width:30px;height:30px;flex-shrink:0;border-radius:10px;background:var(--line);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.quiz-opts button:hover:not(:disabled){border-color:var(--p2);transform:translateX(-4px)}
+.quiz-opts button.ok{border-color:var(--p5);background:color-mix(in srgb,var(--p5) 14%,transparent)}
+.quiz-opts button.ok .ol{background:var(--p5);color:#04120c}
+.quiz-opts button.bad{border-color:var(--p3);background:color-mix(in srgb,var(--p3) 12%,transparent)}
+.quiz-opts button.bad .ol{background:var(--p3);color:#fff}
+.quiz-opts button:disabled{cursor:default;opacity:.9}
+.quiz-done{text-align:center;padding:20px 0}
+.quiz-done .score{font-size:3.4rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.quiz-done p{color:var(--muted);margin:10px 0 22px;line-height:2}
+.quiz-done button,.quiz-reset{padding:13px 34px;border:none;border-radius:40px;background:var(--grad);color:#fff;font-family:inherit;font-weight:800;cursor:pointer;transition:.25s;font-size:.95rem}
+.quiz-done button:hover,.quiz-reset:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(124,92,255,.4)}
+.flash-zone{max-width:520px;margin:0 auto;text-align:center}
+.flash{height:260px;perspective:1200px;cursor:pointer;margin-bottom:18px}
+.flash-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,.2,.2,1)}
+.flash.flipped .flash-inner{transform:rotateY(180deg)}
+.flash-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.flash-front{background:var(--card)}
+.flash-back{background:var(--grad);color:#fff;transform:rotateY(180deg)}
+.flash-face .fg{font-family:'Fira Code',monospace;font-size:3.6rem;font-weight:600;direction:ltr}
+.flash-face .fb{font-size:1.5rem;font-weight:900}
+.flash-face small{color:var(--muted);font-weight:700}
+.flash-face .fu{font-family:'Fira Code',monospace;direction:ltr;background:rgba(255,255,255,.2);padding:4px 16px;border-radius:20px;font-weight:600}
+.flash-controls{display:flex;gap:10px;justify-content:center}
+.flash-controls button{padding:11px 22px;border-radius:40px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-family:inherit;font-weight:700;cursor:pointer;transition:.25s;font-size:.9rem}
+.flash-controls button:hover{border-color:var(--p2);transform:translateY(-3px)}
+.flash-counter{color:var(--muted);font-weight:800;margin-bottom:12px;font-size:.9rem}
+#top{position:fixed;bottom:24px;left:24px;width:50px;height:50px;border-radius:50%;border:none;cursor:pointer;z-index:800;background:var(--grad);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.35s}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{transform:translateY(-6px)}
+footer{margin-top:90px;padding:44px 22px;text-align:center;border-top:1px solid var(--line);background:color-mix(in srgb,var(--card) 55%,transparent)}
+footer .src{color:var(--muted);font-size:.88rem;line-height:2.2;max-width:680px;margin:0 auto}
+footer a{color:var(--p2);text-decoration:none;font-weight:700}
+footer a:hover{text-decoration:underline}
+.toc{border-radius:var(--r);background:var(--card);border:1px dashed var(--line);padding:26px;margin-bottom:50px}
+.toc h3{font-weight:900;margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.toc ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.toc a{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;color:var(--muted);text-decoration:none;font-weight:700;font-size:.9rem;transition:.25s}
+.toc a:hover{background:color-mix(in srgb,var(--p1) 12%,transparent);color:var(--text);transform:translateX(-4px)}
+.toc a .n{width:26px;height:26px;flex-shrink:0;border-radius:9px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:.75rem;font-weight:800}
+@media(max-width:640px){section{padding:70px 16px 20px}.topic .inner{padding:6px 18px 24px}}
+@media print{nav,#fx,#top,.scroll-hint,.calc,.flash-zone,.quiz-box{display:none!important}body{background:#fff;color:#000}.topic .body,.sol .steps{max-height:none!important}.sym .more{max-height:none!important}}
+</style>
+</head>
+<body>
+
+<canvas id="fx"></canvas>
+<div id="progress"></div>
+
+<nav id="nav">
+  <a href="#hero">الرئيسية</a>
+  <a href="#symbols">الرموز</a>
+  <a href="#laws">القوانين</a>
+  <a href="#notes">الملاحظات</a>
+  <a href="#topics">الشروحات</a>
+  <a href="#calc">حاسبات</a>
+  <a href="#problems">مسائل</a>
+  <a href="#quiz">اختبار</a>
+  <a href="#flash">بطاقات</a>
+  <button class="nav-btn" id="themeBtn" title="الوضع الليلي/النهاري">🌙</button>
+</nav>
+<!-- ============ الغلاف ============ -->
+<header id="hero">
+  <span class="badge"><span class="dot"></span> المراجعة المركزة · فيزياء السادس العلمي · الفصل الثاني</span>
+  <h1>معسكر <span class="grad">الحث الكهرومغناطيسي</span><br><span class="grad2">الفصل الثاني كاملاً</span></h1>
+  <p class="subtitle">موقع دراسي متكامل بتنسيق الصبوري: كل الرموز وأسماؤها ووحداتها، جميع القوانين مع شرحها، أهم الملاحظات الوزارية، مسائل محلولة خطوة بخطوة، حاسبات تفاعلية، واختبار ذكي — كل شيء في مكان واحد.</p>
+  <div class="hero-formula">ε = -N · ΔΦ / Δt</div>
+  <div class="hero-stats">
+    <div class="stat"><b data-count="15">0</b><span>رمزاً ووحدته</span></div>
+    <div class="stat"><b data-count="10">0</b><span>قوانين أساسية</span></div>
+    <div class="stat"><b data-count="12">0</b><span>ملاحظة وزارية</span></div>
+    <div class="stat"><b data-count="6">0</b><span>مسائل محلولة</span></div>
+  </div>
+  <div class="scroll-hint">⌄</div>
+</header>
+
+<!-- ============ فهرس ============ -->
+<section id="toc-sec" style="padding-top:60px">
+  <div class="toc reveal">
+    <h3>📚 فهرس المحتوى — اضغط أي قسم للانتقال إليه</h3>
+    <ul>
+      <li><a href="#symbols"><span class="n">1</span> الرموز وأسماؤها ووحداتها</a></li>
+      <li><a href="#laws"><span class="n">2</span> القوانين الأساسية</a></li>
+      <li><a href="#notes"><span class="n">3</span> الملاحظات الوزارية</a></li>
+      <li><a href="#topics"><span class="n">4</span> الشروحات الكبيرة</a></li>
+      <li><a href="#calc"><span class="n">5</span> الحاسبات التفاعلية</a></li>
+      <li><a href="#problems"><span class="n">6</span> مسائل محلولة</a></li>
+      <li><a href="#quiz"><span class="n">7</span> اختبار سريع</a></li>
+      <li><a href="#flash"><span class="n">8</span> بطاقات الحفظ</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ الرموز ============ -->
+<section id="symbols">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الأول</span>
+    <h2>🔤 الرموز وأسماؤها ووحداتها</h2>
+    <p>كل حرف يظهر في مسائل الفصل الثاني، اسمه الكامل، وحدته، وقانونه الذي يظهر فيه. <b>اضغط على أي بطاقة</b> لتظهر تفاصيل إضافية أسفلها.</p>
+  </div>
+  <div class="grid g-symbols">
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#7c5cff,#00d4ff);--pc:#7c5cff">
+      <span class="glyph">Φ</span><h3>التدفق (الفيض) المغناطيسي</h3>
+      <span class="unit">الوحدة: ويبر Wb</span>
+      <p>عدد خطوط الفيض المغناطيسي المار خلال مساحة عمودية على المجال.</p>
+      <div class="law">Φ = B·A·cosθ</div>
+      <div class="more">يكون <b>أعظمياً</b> عندما θ = 0 (المستوى عمودي على المجال)، ويكون <b>صفراً</b> عندما θ = 90° (المستوى موازٍ للمجال). 1 ويبر = 1 تسلا × 1 م².</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#00d4ff,#3ddc97);--pc:#00d4ff">
+      <span class="glyph">B</span><h3>كثافة الفيض المغناطيسي</h3>
+      <span class="unit">الوحدة: تسلا T</span>
+      <p>شدة المجال المغناطيسي؛ عدد خطوط الفيض النافذة خلال وحدة المساحة العمودية عليها.</p>
+      <div class="law">B = Φ / (A·cosθ)</div>
+      <div class="more">1 تسلا = 1 ويبر/م². تُعطى عادة بقيمة ثابتة في المسائل مثل 0.5T أو 2×10⁻²T.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#3ddc97,#00d4ff);--pc:#3ddc97">
+      <span class="glyph">A</span><h3>المساحة</h3>
+      <span class="unit">الوحدة: متر مربع m²</span>
+      <p>مساحة السطح النافذ خلاله الفيض المغناطيسي (مساحة اللفة).</p>
+      <div class="law">A = π r² = π d²/4</div>
+      <div class="more">إذا كان الملف دائرياً نستخدم A = πr²، وانتبه: نصف القطر r يجب تحويله من سم إلى متر قبل الحساب (÷100).</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ff5c8a,#ffd166);--pc:#ff5c8a">
+      <span class="glyph">N</span><h3>عدد اللفات</h3>
+      <span class="unit">بلا وحدة</span>
+      <p>عدد لفات الملف الكامل؛ يزيد القوة الدافعة المستحثة بزيادة عدد اللفات.</p>
+      <div class="law">ε = -N · ΔΦ/Δt</div>
+      <div class="more">لا يُنسى في مسائل المحول تمييز Np (لفات الابتدائي) عن Ns (لفات الثانوي). عدد اللفات لا وحدة له.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ffd166,#ff5c8a);--pc:#ffd166">
+      <span class="glyph">ε</span><h3>القوة الدافعة الكهربية المستحثة</h3>
+      <span class="unit">الوحدة: فولت V</span>
+      <p>الجهد المتولد في الملف نتيجة تغير التدفق المغناطيسي المار به.</p>
+      <div class="law">ε = -N·ΔΦ/Δt</div>
+      <div class="more">الإشارة السالبة تعبر عن <b>قانون لينز</b>. القيمة العظمى في الدينامو: εmax = NBAω.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#7c5cff,#ff5c8a);--pc:#a78bfa">
+      <span class="glyph">ω</span><h3>السرعة الزاوية</h3>
+      <span class="unit">الوحدة: راديان/ثانية rad/s</span>
+      <p>سرعة دوران الملف داخل المجال المغناطيسي في الدينامو.</p>
+      <div class="law">ω = 2πf = 2π/T</div>
+      <div class="more">حيث f التردد بوحدة الهرتز و T الزمن الدوري بالثانية. كلما زادت السرعة الزاوية زادت ق.د.ك العظمى.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#3ddc97,#ffd166);--pc:#3ddc97">
+      <span class="glyph">f</span><h3>التردد</h3>
+      <span class="unit">الوحدة: هرتز Hz</span>
+      <p>عدد الدورات (الاهتزازات) الكاملة في الثانية الواحدة.</p>
+      <div class="law">f = 1/T = ω/2π</div>
+      <div class="more">الدينامو يحول الطاقة الميكانيكية إلى كهربية <b>ولكنه لا يغير التردد</b>؛ تردد التيار = تردد دوران الملف.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#00d4ff,#7c5cff);--pc:#00d4ff">
+      <span class="glyph">T</span><h3>الزمن الدوري</h3>
+      <span class="unit">الوحدة: ثانية s</span>
+      <p>الزمن اللازم لإكمال دورة واحدة كاملة.</p>
+      <div class="law">T = 1/f = 2π/ω</div>
+      <div class="more">لا تخلط بينه وبين t (الزمن في قانون فاراداي). في شبكة العراق: f = 50Hz أي T = 0.02s.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ff5c8a,#7c5cff);--pc:#ff5c8a">
+      <span class="glyph">L</span><h3>معامل المعاودة الذاتية</h3>
+      <span class="unit">الوحدة: هنري H</span>
+      <p>ميل الملف لمقاومة تغير التيار المار فيه وتوليد ق.د.ك معاودة في نفسه.</p>
+      <div class="law">ε = -L·ΔI/Δt</div>
+      <div class="more">يعتمد على شكل الملف وعدد لفاته. 1 هنري = 1 فولت·ثانية/أمبير. ويُخزن في الملف طاقة: W = ½LI².</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ffd166,#3ddc97);--pc:#ffd166">
+      <span class="glyph">M</span><h3>معامل المعاودة المتبادلة</h3>
+      <span class="unit">الوحدة: هنري H</span>
+      <p>تأثير تغير التيار في ملف (ابتدائي) على توليد ق.د.ك في ملف مجاور (ثانوي).</p>
+      <div class="law">ε₂ = -M·ΔI₁/Δt</div>
+      <div class="more">هذا هو مبدأ عمل المحول: الابتدائي يولد بالمعاودة المتبادلة ق.د.ك في الثانوي دون اتصال مباشر بينهما.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#7c5cff,#3ddc97);--pc:#7c5cff">
+      <span class="glyph">V</span><h3>الجهد الكهربائي</h3>
+      <span class="unit">الوحدة: فولت V</span>
+      <p>فرق الجهد، ويرمز له Vp (الابتدائي) و Vs (الثانوي) في المحول.</p>
+      <div class="law">Vs/Vp = Ns/Np</div>
+      <div class="more">الجهد الفعال (المؤثر): Vrms = Vmax/√2 ≈ 0.707 Vmax. مثال: 220 فولت هي القيمة الفعالة للتيار المنزلي.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#3ddc97,#7c5cff);--pc:#3ddc97">
+      <span class="glyph">I</span><h3>شدة التيار الكهربائي</h3>
+      <span class="unit">الوحدة: أمبير A</span>
+      <p>معدل مرور الشحنات، ويرمز له Ip و Is في المحول.</p>
+      <div class="law">Ip/Is = Ns/Np</div>
+      <div class="more">في المحول (كفاءة 100%): التيار يتناسب <b>عكسياً</b> مع الجهد؛ المحول الرافع يرفع الجهد ويخفض التيار والعكس.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#00d4ff,#ffd166);--pc:#00d4ff">
+      <span class="glyph">θ</span><h3>الزاوية (ثيتا)</h3>
+      <span class="unit">الوحدة: درجة / راديان</span>
+      <p>الزاوية بين العمود الناظمي للمستوى وبين اتجاه المجال المغناطيسي.</p>
+      <div class="law">Φ = B·A·cosθ</div>
+      <div class="more">θ = 0° ← الفيض أعظمي، θ = 90° ← الفيض صفر. وفي الدينامو أثناء الدوران: θ = ωt فيصبح Φ = BA·cos(ωt).</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ff5c8a,#3ddc97);--pc:#ff5c8a">
+      <span class="glyph">W</span><h3>الطاقة المخزنة في الملف</h3>
+      <span class="unit">الوحدة: جول J</span>
+      <p>الطاقة المغناطيسية المخزنة في مجال الملف الحامل لتيار.</p>
+      <div class="law">W = ½·L·I²</div>
+      <div class="more">تتضاعف الطاقة أربع مرات بزيادة التيار إلى الضعف لأنها تتناسب مع <b>مربع</b> التيار.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+    <div class="sym reveal" style="--c:linear-gradient(90deg,#ffd166,#7c5cff);--pc:#ffd166">
+      <span class="glyph">η</span><h3>كفاءة المحول (إيتا)</h3>
+      <span class="unit">الوحدة: نسبة مئوية %</span>
+      <p>نسبة القدرة الخارجة من الثانوي إلى القدرة الداخلة إلى الابتدائي.</p>
+      <div class="law">η = (Ps/Pp) × 100%</div>
+      <div class="more">المحول المثالي كفاءته 100%: Pp = Ps أي Vp·Ip = Vs·Is. وواقعياً تقل الكفاءة بسبب تسرب الفيض والدوامات ومقاومة اللفات.</div>
+      <span class="hint">اضغط للمزيد ⌄</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ القوانين ============ -->
+<section id="laws">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الثاني</span>
+    <h2>⚖️ القوانين الأساسية للفصل الثاني</h2>
+    <p>جميع قوانين الحث الكهرومغناطيسي مع الشرح والاستخدام. مرر على أي قانون واضغط أيقونة النسخ لنسخ صيغته.</p>
+  </div>
+  <div class="grid g-laws">
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#7c5cff,#00d4ff)">
+      <div class="top"><span class="num">1</span><h3>التدفق المغناطيسي</h3></div>
+      <div class="formula"><button class="copy">📋</button>Φ = B · A · cos θ</div>
+      <div class="desc">يحسب عدد خطوط الفيض النافذة خلال مساحة. <b>أعظمي</b> عندما يكون المستوى عمودياً على المجال (θ = 0) و<b>صفراً</b> عند التوازي (θ = 90°).</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#00d4ff,#3ddc97)">
+      <div class="top"><span class="num">2</span><h3>قانون فاراداي — لينز</h3></div>
+      <div class="formula"><button class="copy">📋</button>ε = - N · ΔΦ / Δt</div>
+      <div class="desc">القوة الدافعة المستحثة تتناسب مع معدل تغير التدفق المغناطيسي. الإشارة السالبة تعبر عن قانون لينز (اعتراض السبب).</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#3ddc97,#ffd166)">
+      <div class="top"><span class="num">3</span><h3>التدفق في الدينامو (الدوران)</h3></div>
+      <div class="formula"><button class="copy">📋</button>Φ = B·A·cos(ωt)</div>
+      <div class="desc">عند دوران الملف بسرعة زاوية ω تتغير الزاوية مع الزمن θ = ωt، فيتغير التدفق جيبياً مع الزمن.</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#ffd166,#ff5c8a)">
+      <div class="top"><span class="num">4</span><h3>ق.د.ك اللحظية للدينامو</h3></div>
+      <div class="formula"><button class="copy">📋</button>ε = N·B·A·ω · sin(ωt)</div>
+      <div class="desc">القوة الدافعة المستحثة تتغير جيبياً مع الزمن؛ تصل للصفر عندما يكون مستوى الملف عمودياً على المجال (التدفق أعظمي).</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#ff5c8a,#7c5cff)">
+      <div class="top"><span class="num">5</span><h3>ق.د.ك العظمى للدينامو</h3></div>
+      <div class="formula"><button class="copy">📋</button>εmax = N·B·A·ω</div>
+      <div class="desc">تحدث عندما يكون مستوى الملف موازياً للمجال المغناطيسي، أي عندما sin(ωt) = 1.</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#7c5cff,#ffd166)">
+      <div class="top"><span class="num">6</span><h3>القيمة الفعالة (المؤثرة)</h3></div>
+      <div class="formula"><button class="copy">📋</button>Vrms = Vmax / √2</div>
+      <div class="desc">الجهد أو التيار الفعال يساوي القيمة العظمى مقسومة على الجذر التربيعي للاثنين (≈ 0.707 من القيمة العظمى).</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#00d4ff,#ff5c8a)">
+      <div class="top"><span class="num">7</span><h3>معادلة المحول</h3></div>
+      <div class="formula"><button class="copy">📋</button>Vp / Vs = Np / Ns</div>
+      <div class="desc">نسبة جهدي المحول تساوي نسبة عدد اللفات. إذا Ns &gt; Np فالمحول <b>رافع</b>، وإذا Ns &lt; Np فهو <b>خافض</b>.</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#3ddc97,#7c5cff)">
+      <div class="top"><span class="num">8</span><h3>علاقة التيارات في المحول</h3></div>
+      <div class="formula"><button class="copy">📋</button>Ip / Is = Ns / Np &nbsp;|&nbsp; Vp·Ip = Vs·Is</div>
+      <div class="desc">التيار يتناسب عكسياً مع الجهد (كفاءة 100%). المحول الرافع يرفع الجهد ويخفض التيار والعكس بالعكس.</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#ffd166,#00d4ff)">
+      <div class="top"><span class="num">9</span><h3>كفاءة المحول</h3></div>
+      <div class="formula"><button class="copy">📋</button>η = ( Ps / Pp ) × 100%</div>
+      <div class="desc">نسبة القدرة الخارجة إلى الداخلة. تقل الكفاءة واقعياً بسبب: تسرب الفيض، تيار الفوكس (الدوامات)، مقاومة اللفات، والتخلف المغناطيسي.</div>
+    </div>
+    <div class="law-card reveal" style="--c:linear-gradient(135deg,#ff5c8a,#00d4ff)">
+      <div class="top"><span class="num">10</span><h3>المعاودة الذاتية وطاقة الملف</h3></div>
+      <div class="formula"><button class="copy">📋</button>ε = -L·ΔI/Δt &nbsp;|&nbsp; W = ½·L·I²</div>
+      <div class="desc">الملف يعاكس تغير التيار المار فيه (ملف الخانق)، ويخزن طاقة مغناطيسية تتناسب مع مربع التيار.</div>
+    </div>
+  </div>
+</section>
+<!-- ============ الملاحظات ============ -->
+<section id="notes">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الثالث</span>
+    <h2>📌 الملاحظات والتوصيات الوزارية</h2>
+    <p>أهم النقاط التي تتكرر في الامتحان الوزاري — احفظها كما هي.</p>
+  </div>
+  <div class="grid g-notes">
+    <div class="note reveal" style="--nc:#ffd166">
+      <h3>⚡ تعريف الحث الكهرومغناطيسي</h3>
+      <p>ظاهرة توليد قوة دافعة كهربية (وتيار كهربائي) في ملف نتيجة <b>تغير التدفق المغناطيسي</b> المار خلاله.</p>
+      <span class="imp">تعريف وزاري — يحفظ حرفياً</span>
+    </div>
+    <div class="note reveal" style="--nc:#a78bfa">
+      <h3>🧭 قانون لينز</h3>
+      <p>اتجاه التيار المستحث يكون بحيث يعاكس <b>التغير في التدفق المغناطيسي</b> المسبب له (يعترض السبب المولد له).</p>
+      <span class="imp">يشرح الإشارة السالبة في قانون فاراداي</span>
+    </div>
+    <div class="note reveal" style="--nc:#3ddc97">
+      <h3>🌀 متى يتولد تيار مستحث؟</h3>
+      <p>يتولد تيار مستحث فقط عندما <mark>يتغير</mark> التدفق المغناطيسي: تغير B أو تغير A أو تغير الزاوية θ. التدفق الثابت لا يولد شيئاً.</p>
+      <span class="imp">سؤال كلاميات متكرر</span>
+    </div>
+    <div class="note reveal" style="--nc:#ff9aa2">
+      <h3>🏭 الدينامو (المولد)</h3>
+      <p>يحول <b>الطاقة الميكانيكية إلى طاقة كهربائية</b> اعتماداً على الحث الكهرومغناطيسي، ويولد تياراً متردداً جيبي الشكل.</p>
+      <span class="imp">ق.د.ك العظمى: εmax = NBAω</span>
+    </div>
+    <div class="note reveal" style="--nc:#7ee8fa">
+      <h3>🔌 المحول</h3>
+      <p>جهاز يرفع أو يخفض الجهد المتردد اعتماداً على <b>المعاودة المتبادلة</b>، ويعمل فقط مع التيار المتردد AC لا مع DC.</p>
+      <span class="imp">لا يغير التردد ولا القدرة (الكفاءة 100%)</span>
+    </div>
+    <div class="note reveal" style="--nc:#c3f584">
+      <h3>⬆️⬇️ رافع أم خافض؟</h3>
+      <p>محول <b>رافع</b>: Ns &gt; Np ← يرفع الجهد ويخفض التيار. محول <b>خافض</b>: Ns &lt; Np ← يخفض الجهد ويرفع التيار.</p>
+      <span class="imp">قاعدة سريعة للوزاري</span>
+    </div>
+    <div class="note reveal" style="--nc:#ffd6a5">
+      <h3>📉 نقص كفاءة المحول الحقيقي</h3>
+      <p>1) تسرب جزء من الفيض. 2) تيار الفوكس (الدوامات) في القلب. 3) مقاومة لفات الملفين. 4) التخلف المغناطيسي للقلب الحديدي.</p>
+      <span class="imp">يطلب كسؤال تعدادي</span>
+    </div>
+    <div class="note reveal" style="--nc:#b8b5ff">
+      <h3>🚫 ملف الخانق</h3>
+      <p>ملف ذو معاودة ذاتية عالية يقاوم <b>تغير التيار</b>؛ يعيق مرور التيار المتردد ويسمح بمرور المستمر — يؤخر الاستجابة.</p>
+      <span class="imp">يعتمد على ε = -L·ΔI/Δt</span>
+    </div>
+    <div class="note reveal" style="--nc:#ffb5a7">
+      <h3>📐 حساب المساحة</h3>
+      <p>إذا كان قطر اللفة <mark>d</mark> سم فالمساحة: A = π(d/200)² م². <b>الخطأ الشائع</b>: نسيان التحويل من سم إلى متر أو استخدام القطر بدل نصف القطر.</p>
+      <span class="imp">خطأ يخسر درجات كثيرة</span>
+    </div>
+    <div class="note reveal" style="--nc:#caffbf">
+      <h3>🔄 علاقة التدفق بق.د.ك</h3>
+      <p>عندما يكون التدفق <b>أعظمياً</b> تكون ق.د.ك المستحثة <b>صفراً</b>، وعندما يكون التدفق صفراً تكون ق.د.ك <b>عظمى</b> — علاقة عكسية طورية.</p>
+      <span class="imp">سؤال مفهومي مهم جداً</span>
+    </div>
+    <div class="note reveal" style="--nc:#fdffb6">
+      <h3>🔊 القيمة الفعالة</h3>
+      <p>الجهد المنزلي 220V هو <b>القيمة الفعالة</b>، وقيمته العظمى = 220 × √2 ≈ 311V. والأميتر والفولتميتر يقيسان القيم الفعالة.</p>
+      <span class="imp">مثال عددي متكرر</span>
+    </div>
+    <div class="note reveal" style="--nc:#ffc6ff">
+      <h3>🧲 طرق تغيير التدفق</h3>
+      <p>1) تحريك المغناطيس نحو الملف أو بعيداً عنه. 2) تغير شدة المجال B. 3) تغير مساحة اللفة A. 4) دوران الملف (تغير الزاوية θ) كما في الدينامو.</p>
+      <span class="imp">أربع طرق — تعدادية</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ الشروحات ============ -->
+<section id="topics">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الرابع</span>
+    <h2>📖 الشروحات الكبيرة — افتح كل موضوع</h2>
+    <p>شرح مفصل لكل محور من محاور الفصل الثاني. اضغط على العنوان لفتح الشرح.</p>
+  </div>
+
+  <div class="topic reveal" style="--c:linear-gradient(135deg,#7c5cff,#00d4ff)">
+    <div class="head">
+      <span class="icon">🧲</span>
+      <div><h3>الحث الكهرومغناطيسي والتدفق المغناطيسي</h3><p>الأساس النظري للفصل كله</p></div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="body"><div class="inner">
+      <h4>ما هو الحث الكهرومغناطيسي؟</h4>
+      <p>اكتشف العالم <b>مايكل فاراداي</b> سنة 1831م أنه عندما يتغير التدفق المغناطيسي النافذ خلال ملف موصول بجلفانومتر تنحرف إبرة الجلفانومتر دليلاً على تولد قوة دافعة كهربية وتيار في الملف، دون أي مصدر كهربائي خارجي. هذه الظاهرة تسمى <mark>الحث الكهرومغناطيسي</mark>.</p>
+      <h4>التدفق المغناطيسي Φ</h4>
+      <p>هو مقياس لعدد خطوط الفيض المغناطيسي التي تخترق مساحة معينة:</p>
+      <span class="mini-formula">Φ = B · A · cos θ</span>
+      <ul>
+        <li><b>أعظم قيمة للفيض:</b> عندما يكون مستوى اللفة عمودياً على خطوط المجال (θ = 0): <span class="mini-formula">Φmax = B·A</span></li>
+        <li><b>أدنى قيمة (صفر):</b> عندما يكون المستوى موازياً لخطوط المجال (θ = 90°) لأن cos90° = 0.</li>
+        <li><b>وحدة الفيض:</b> الويبر Wb، و 1Wb = 1T·m².</li>
+      </ul>
+      <h4>شروط توليد التيار المستحث</h4>
+      <ul>
+        <li>وجود ملف (دائرة مغلقة) داخل مجال مغناطيسي.</li>
+        <li><mark>تغير</mark> التدفق المغناطيسي المار بالملف مع الزمن — ويتم بإحدى الطرق: تحريك المغناطيس، تغير شدة المجال، تغير المساحة، أو تدوير الملف.</li>
+      </ul>
+      <h4>تجربة فاراداي</h4>
+      <p>عند إدخال مغناطيس في ملف يتولد تيار في اتجاه، وعند إخراجه يتولد تيار في الاتجاه المعاكس، وعند ثبات المغناطيس <b>لا يتولد تيار</b> مهما كانت شدته — لأن التدفق لم يتغير.</p>
+    </div></div>
+  </div>
+
+  <div class="topic reveal" style="--c:linear-gradient(135deg,#00d4ff,#3ddc97)">
+    <div class="head">
+      <span class="icon">⚖️</span>
+      <div><h3>قانونا فاراداي ولينز</h3><p>قلب الفصل الثاني وأكثر ما يأتي في الوزاري</p></div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="body"><div class="inner">
+      <h4>قانون فاراداي</h4>
+      <p>القوة الدافعة الكهربية المستحثة في ملف تتناسب طردياً مع <b>معدل تغير التدفق المغناطيسي</b> المار خلاله ومع عدد لفات الملف:</p>
+      <span class="mini-formula">ε = - N · (ΔΦ / Δt)</span>
+      <ul>
+        <li>ΔΦ تغير التدفق = Φ₂ − Φ₁ بوحدة الويبر.</li>
+        <li>Δt الفترة الزمنية التي حدث خلالها التغير بالثانية.</li>
+        <li>ε بوحدة الفولت. لو كان الملف لفة واحدة فإن N = 1.</li>
+      </ul>
+      <h4>قانون لينز</h4>
+      <p><mark>اتجاه التيار المستحث يكون بحيث يعاكس التغير في التدفق المغناطيسي الذي أحدثه</mark> — أي أن التيار المستحث يولد مجالاً مغناطيسياً معاكساً للتغير الحادث. الإشارة السالبة في قانون فاراداي تعبر عن هذا القانون.</p>
+      <h4>تجربة يقينية للفهم</h4>
+      <ul>
+        <li>اقتراب قطب المغناطيس من اللفة ← يزداد الفيض ← يولد الملف مجالاً معاكساً لطرد المغناطيس (تنافر).</li>
+        <li>إبعاد المغناطيس ← يقل الفيض ← يولد الملف مجالاً بنفس الاتجاه لجذب المغناطيس ومقاومة الإبعاد.</li>
+      </ul>
+      <h4>ملاحظة حل المسائل</h4>
+      <p>في الحسابات نستخدم عادة <b>المقدار</b> فقط: <span class="mini-formula">|ε| = N·ΔΦ/Δt</span> ونحدد الاتجاه بقانون لينز وقاعدة اليد اليمنى.</p>
+    </div></div>
+  </div>
+
+  <div class="topic reveal" style="--c:linear-gradient(135deg,#3ddc97,#ffd166)">
+    <div class="head">
+      <span class="icon">🏭</span>
+      <div><h3>الدينامو (المولد الكهربائي)</h3><p>التطبيق الأول للحث — تيار متردد جيبي</p></div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="body"><div class="inner">
+      <h4>مبدأ العمل</h4>
+      <p>ملف يدور بسرعة زاوية ثابتة ω داخل مجال مغناطيسي، فتتغير الزاوية مع الزمن θ = ωt ويتغير التدفق باستمرار مولداً قوة دافعة كهربية مترددة:</p>
+      <span class="mini-formula">Φ = B·A·cos(ωt)</span>
+      <span class="mini-formula">ε = N·B·A·ω·sin(ωt)</span>
+      <h4>القيم المهمة</h4>
+      <ul>
+        <li><b>ق.د.ك العظمى:</b> <span class="mini-formula">εmax = N·B·A·ω</span> — عندما يكون مستوى الملف موازياً للمجال.</li>
+        <li><b>ق.د.ك اللحظية:</b> <span class="mini-formula">ε = εmax·sin(ωt)</span> — وتساوي صفراً عندما يكون مستوى الملف عمودياً على المجال.</li>
+        <li><b>القيمة الفعالة:</b> <span class="mini-formula">Vrms = εmax/√2</span>.</li>
+        <li><b>التردد:</b> يساوي تردد دوران الملف؛ الدينامو لا يغير التردد.</li>
+      </ul>
+      <h4>تحويل الطاقة</h4>
+      <p>الدينامو يحول <mark>الطاقة الميكانيكية إلى كهربائية</mark>: نعطيه دوراناً (توربينات ماء، بخار، هواء) فيولد كهرباء. ويعمل بعكس المحرك الذي يحول الكهربائية إلى ميكانيكية.</p>
+      <h4>خطوات حل مسألة دينامو</h4>
+      <ul>
+        <li>1) احسب المساحة A = πr² (حوّل سم إلى م).</li>
+        <li>2) احسب ω = 2πf أو ω = 2π/T.</li>
+        <li>3) طبّق εmax = N·B·A·ω مباشرة.</li>
+        <li>4) للحظة الزمنية t: ε = εmax·sin(ωt).</li>
+      </ul>
+    </div></div>
+  </div>
+
+  <div class="topic reveal" style="--c:linear-gradient(135deg,#ffd166,#ff5c8a)">
+    <div class="head">
+      <span class="icon">🔌</span>
+      <div><h3>المحول الكهربائي</h3><p>رفع وخفض الجهد المتردد — والمعاودة المتبادلة</p></div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="body"><div class="inner">
+      <h4>تركيب المحول</h4>
+      <p>يتكون من <b>ملف ابتدائي</b> موصل بمصدر متردد، <b>ملف ثانوي</b> موصل بالحمل، و<b>قلب حديدي</b> يركز الفيض المغناطيسي ويربط الملفين دون اتصال كهربائي مباشر.</p>
+      <h4>مبدأ العمل (المعاودة المتبادلة)</h4>
+      <p>التيار المتردد في الابتدائي يولد فيضاً متغيراً في القلب الحديدي، فينفذ خلال الثانوي ويولد فيه ق.د.ك مستحثة بالمعاودة المتبادلة: <span class="mini-formula">ε₂ = -M·ΔI₁/Δt</span></p>
+      <h4>معادلات المحول (كفاءة 100%)</h4>
+      <span class="mini-formula">Vp/Vs = Np/Ns</span>
+      <span class="mini-formula">Ip/Is = Ns/Np</span>
+      <span class="mini-formula">Vp·Ip = Vs·Is</span>
+      <ul>
+        <li><b>رافع:</b> Ns &gt; Np ← Vs &gt; Vp و Is &lt; Ip.</li>
+        <li><b>خافض:</b> Ns &lt; Np ← Vs &lt; Vp و Is &gt; Ip.</li>
+        <li>المحول <b>لا يغير التردد</b> ولا القدرة (في الحالة المثالية).</li>
+        <li>يعمل مع التيار المتردد فقط — التيار المستمر DC لا يولد فيضاً متغيراً.</li>
+      </ul>
+      <h4>الكفاءة</h4>
+      <span class="mini-formula">η = (Vs·Is / Vp·Ip) × 100%</span>
+      <p>أسباب نقص الكفاءة: تسرب الفيض المغناطيسي، تيار الفوكس (الدوامات)، مقاومة لفات الملفين، التخلف المغناطيسي للقلب.</p>
+      <h4>لماذا نرفع الجهد في خطوط النقل؟</h4>
+      <p>لأن القدرة المفقودة في الأسلاك P = I²R تتناسب مع <mark>مربع التيار</mark>؛ رفع الجهد يخفض التيار فيقل الفقد الحر في كابلات النقل كثيراً.</p>
+    </div></div>
+  </div>
+
+  <div class="topic reveal" style="--c:linear-gradient(135deg,#ff5c8a,#7c5cff)">
+    <div class="head">
+      <span class="icon">🌀</span>
+      <div><h3>المعاودة الذاتية وملف الخانق</h3><p>مقاومة الملف لتغير التيار</p></div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="body"><div class="inner">
+      <h4>المعاودة الذاتية</h4>
+      <p>عندما يتغير التيار المار في ملف يتغير فيضه المغناطيسي، فيولد الملف في نفسه ق.د.ك معاودة تعاكس التغير:</p>
+      <span class="mini-formula">ε = - L · ΔI / Δt</span>
+      <ul>
+        <li><b>L معامل المعاودة الذاتية</b> وحدته <b>الهنري H</b>، ويعتمد على أبعاد الملف وعدد لفاته ووجود قلب حديدي.</li>
+        <li>إشارة السالب تعني أن ق.د.ك المعاودة تعاكس تغير التيار (قانون لينز مرة أخرى).</li>
+      </ul>
+      <h4>الطاقة المخزنة في الملف</h4>
+      <span class="mini-formula">W = ½ · L · I²</span>
+      <p>الطاقة المخزنة في المجال المغناطيسي للملف بوحدة الجول؛ تتضاعف أربع مرات إذا تضاعف التيار.</p>
+      <h4>ملف الخانق (الخنق)</h4>
+      <ul>
+        <li>ملف ذو معاودة ذاتية كبيرة (عدد لفات كبير + قلب حديدي).</li>
+        <li>يقاوم تغير التيار: <b>يعيق مرور التيار المتردد</b> بينما يسمح لمرور المستمر (بعد لحظة الاتصال).</li>
+        <li>يستخدم في دوائر التقويم والمرشحات وحماية الدوائر من التغيرات المفاجئة.</li>
+      </ul>
+    </div></div>
+  </div>
+</section>
+<!-- ============ الحاسبات ============ -->
+<section id="calc">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الخامس</span>
+    <h2>🧮 حاسبات تفاعلية — حلّ فوري</h2>
+    <p>أدخل المعطيات واحسب النتيجة فوراً بأي من قوانين الفصل الثاني.</p>
+  </div>
+  <div class="grid g-calc">
+
+    <div class="calc reveal">
+      <h3><span class="ic">Φ</span>التدفق المغناطيسي</h3>
+      <span class="flabel">كثافة الفيض B (تسلا)</span>
+      <input type="number" id="fB" step="any" placeholder="مثال: 0.5">
+      <div class="row2">
+        <div><span class="flabel">المساحة A (م²)</span><input type="number" id="fA" step="any" placeholder="مثال: 0.02"></div>
+        <div><span class="flabel">الزاوية θ (درجة)</span><input type="number" id="fTh" step="any" placeholder="مثال: 0"></div>
+      </div>
+      <button class="go" onclick="calcFlux()">احسب الفيض ⚡</button>
+      <div class="res" id="resFlux">النتيجة تظهر هنا</div>
+    </div>
+
+    <div class="calc reveal">
+      <h3><span class="ic">ε</span>قانون فاراداي</h3>
+      <div class="row2">
+        <div><span class="flabel">عدد اللفات N</span><input type="number" id="fN" step="any" placeholder="مثال: 100"></div>
+        <div><span class="flabel">ΔΦ (ويبر)</span><input type="number" id="fDPhi" step="any" placeholder="مثال: 0.01"></div>
+      </div>
+      <span class="flabel">Δt (ثانية)</span>
+      <input type="number" id="fDt" step="any" placeholder="مثال: 0.1">
+      <button class="go" onclick="calcFaraday()">احسب ق.د.ك المستحثة ⚡</button>
+      <div class="res" id="resFar">النتيجة تظهر هنا</div>
+    </div>
+
+    <div class="calc reveal">
+      <h3><span class="ic">🏭</span>ق.د.ك الدينامو العظمى</h3>
+      <div class="row2">
+        <div><span class="flabel">عدد اللفات N</span><input type="number" id="dN" step="any" placeholder="مثال: 500"></div>
+        <div><span class="flabel">B (تسلا)</span><input type="number" id="dB" step="any" placeholder="مثال: 0.2"></div>
+      </div>
+      <div class="row2">
+        <div><span class="flabel">نصف القطر r (سم)</span><input type="number" id="dr" step="any" placeholder="مثال: 10"></div>
+        <div><span class="flabel">التردد f (هرتز)</span><input type="number" id="df" step="any" placeholder="مثال: 50"></div>
+      </div>
+      <button class="go" onclick="calcDynamo()">احسب εmax ⚡</button>
+      <div class="res" id="resDyn">النتيجة تظهر هنا</div>
+    </div>
+
+    <div class="calc reveal">
+      <h3><span class="ic">🔌</span>حاسبة المحول</h3>
+      <span class="flabel">جهد الابتدائي Vp (فولت)</span>
+      <input type="number" id="tVp" step="any" placeholder="مثال: 220">
+      <div class="row2">
+        <div><span class="flabel">لفات الابتدائي Np</span><input type="number" id="tNp" step="any" placeholder="مثال: 1000"></div>
+        <div><span class="flabel">لفات الثانوي Ns</span><input type="number" id="tNs" step="any" placeholder="مثال: 100"></div>
+      </div>
+      <button class="go" onclick="calcTrans()">احسب جهد الثانوي ⚡</button>
+      <div class="res" id="resTr">النتيجة تظهر هنا</div>
+    </div>
+
+    <div class="calc reveal">
+      <h3><span class="ic">W</span>الطاقة المخزنة في الملف</h3>
+      <div class="row2">
+        <div><span class="flabel">المعاودة L (هنري)</span><input type="number" id="wL" step="any" placeholder="مثال: 2"></div>
+        <div><span class="flabel">التيار I (أمبير)</span><input type="number" id="wI" step="any" placeholder="مثال: 3"></div>
+      </div>
+      <button class="go" onclick="calcEnergy()">احسب الطاقة ⚡</button>
+      <div class="res" id="resW">النتيجة تظهر هنا</div>
+    </div>
+
+    <div class="calc reveal">
+      <h3><span class="ic">∿</span>القيمة الفعالة</h3>
+      <span class="flabel">القيمة العظمى Vmax (فولت)</span>
+      <input type="number" id="rV" step="any" placeholder="مثال: 311">
+      <button class="go" onclick="calcRms()">احسب Vrms ⚡</button>
+      <div class="res" id="resRms">النتيجة تظهر هنا</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ المسائل ============ -->
+<section id="problems">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم السادس</span>
+    <h2>✏️ مسائل محلولة خطوة بخطوة</h2>
+    <p>نماذج من مسائل الفصل الثاني بنمط الوزاري. حاول حلها بنفسك أولاً ثم اضغط لعرض الحل.</p>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">1</span><p>لفة دائرية نصف قطرها 10 سم موضوعاً عمودياً على مجال مغناطيسي كثافة فيضه 0.5 تسلا، فإذا تغيرت الزاوية بين عمود المستوى والمجال من 0° إلى 60° خلال زمن قدره 0.1 ثانية، احسب القوة الدافعة المستحثة في اللفة.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: r = 0.1m ، B = 0.5T ، θ₁ = 0° ، θ₂ = 60° ، Δt = 0.1s ، N = 1.</span></div>
+      <div class="step"><span class="sn">2</span><span>المساحة: <span class="fx">A = πr² = π(0.1)² = 0.0314 m²</span></span></div>
+      <div class="step"><span class="sn">3</span><span>الفيض الابتدائي: <span class="fx">Φ₁ = BA·cos0 = 0.5 × 0.0314 = 0.0157 Wb</span></span></div>
+      <div class="step"><span class="sn">4</span><span>الفيض النهائي: <span class="fx">Φ₂ = BA·cos60 = 0.5 × 0.0314 × 0.5 = 0.00785 Wb</span></span></div>
+      <div class="step"><span class="sn">5</span><span>التغير في الفيض: <span class="fx">ΔΦ = 0.0157 − 0.00785 = 0.00785 Wb</span></span></div>
+      <div class="step"><span class="sn">6</span><span>قانون فاراداي: <span class="fx">|ε| = N·ΔΦ/Δt = 1 × 0.00785 / 0.1 ≈ 0.0785 V</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: ε ≈ 0.0785 فولت (≈ 78.5 mV)</b></span></div>
+    </div></div>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">2</span><p>ملف له 100 لفة، انخفض التدفق المغناطيسي المار به من 0.05 ويبر إلى الصفر خلال زمن 0.02 ثانية، احسب القوة الدافعة الكهربية المستحثة فيه.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: N = 100 ، Φ₁ = 0.05Wb ، Φ₂ = 0 ، Δt = 0.02s.</span></div>
+      <div class="step"><span class="sn">2</span><span>تغير الفيض: <span class="fx">ΔΦ = 0 − 0.05 = −0.05 Wb</span></span></div>
+      <div class="step"><span class="sn">3</span><span>قانون فاراداي: <span class="fx">|ε| = N·ΔΦ/Δt = 100 × 0.05 / 0.02</span></span></div>
+      <div class="step"><span class="sn">4</span><span><span class="fx">|ε| = 100 × 2.5 = 250 V</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: ε = 250 فولت</b> — ولاحظ أن الإشارة السالبة تعبر عن قانون لينز وليست ضمن الحساب العددي.</span></div>
+    </div></div>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">3</span><p>دينامو ملفه 500 لفة نصف قطر اللفة 5 سم، يدور داخل مجال كثافة فيضه 0.2 تسلا بتردد 50 هرتز، احسب: (أ) ق.د.ك العظمى (ب) القيمة الفعالة لق.د.ك.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: N = 500 ، r = 0.05m ، B = 0.2T ، f = 50Hz.</span></div>
+      <div class="step"><span class="sn">2</span><span>المساحة: <span class="fx">A = πr² = π(0.05)² = 7.85×10⁻³ m²</span></span></div>
+      <div class="step"><span class="sn">3</span><span>السرعة الزاوية: <span class="fx">ω = 2πf = 2π×50 = 314.16 rad/s</span></span></div>
+      <div class="step"><span class="sn">4</span><span>ق.د.ك العظمى: <span class="fx">εmax = N·B·A·ω = 500 × 0.2 × 7.85×10⁻³ × 314.16 ≈ 246.7 V</span></span></div>
+      <div class="step"><span class="sn">5</span><span>القيمة الفعالة: <span class="fx">Vrms = εmax/√2 = 246.7 / 1.414 ≈ 174.4 V</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: εmax ≈ 246.7 فولت ، Vrms ≈ 174.4 فولت</b></span></div>
+    </div></div>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">4</span><p>محول مثالي ابتداؤه 1200 لفة ويوصل بجهد متردد مقداره 240 فولت، ثانويه 100 لفة. احسب جهد الثانوي وحدد نوع المحول.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: Np = 1200 ، Vp = 240V ، Ns = 100.</span></div>
+      <div class="step"><span class="sn">2</span><span>معادلة المحول: <span class="fx">Vs = Vp × (Ns/Np)</span></span></div>
+      <div class="step"><span class="sn">3</span><span><span class="fx">Vs = 240 × (100/1200) = 240 × (1/12) = 20 V</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: Vs = 20 فولت — المحول خافض</b> لأن Ns &lt; Np.</span></div>
+    </div></div>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">5</span><p>محول مثالي رافع يتلقى ابتداؤه جهد 110 فولت وتياراً شدته 4 أمبير، وكان جهد ثانويه 2200 فولت. احسب تيار الثانوي وقدرة المحول.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: Vp = 110V ، Ip = 4A ، Vs = 2200V ، محول مثالي η = 100%.</span></div>
+      <div class="step"><span class="sn">2</span><span>القدرة الداخلة: <span class="fx">Pp = Vp·Ip = 110 × 4 = 440 W</span></span></div>
+      <div class="step"><span class="sn">3</span><span>المحول مثالي: <span class="fx">Ps = Pp = 440 W</span></span></div>
+      <div class="step"><span class="sn">4</span><span>تيار الثانوي: <span class="fx">Is = Ps/Vs = 440/2200 = 0.2 A</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: Is = 0.2 أمبير ، القدرة = 440 واط</b> — لاحظ رفع الجهد 20 مرة خفض التيار 20 مرة.</span></div>
+    </div></div>
+  </div>
+
+  <div class="sol reveal">
+    <div class="q"><span class="qn">6</span><p>ملف معامل معاودته الذاتية 2 هنري يمر به تيار تغير من الصفر إلى 3 أمبير خلال 0.5 ثانية. احسب: (أ) ق.د.ك المعاودة (ب) الطاقة المخزنة في الملف عند اكتمال التيار.</p><span class="chev">⌄</span></div>
+    <div class="steps"><div class="inner">
+      <div class="step"><span class="sn">1</span><span>المعطيات: L = 2H ، I₁ = 0 ، I₂ = 3A ، Δt = 0.5s.</span></div>
+      <div class="step"><span class="sn">2</span><span>تغير التيار: <span class="fx">ΔI = 3 − 0 = 3 A</span></span></div>
+      <div class="step"><span class="sn">3</span><span>ق.د.ك المعاودة: <span class="fx">|ε| = L·ΔI/Δt = 2 × 3 / 0.5 = 12 V</span></span></div>
+      <div class="step"><span class="sn">4</span><span>الطاقة المخزنة: <span class="fx">W = ½·L·I² = ½ × 2 × 3² = 9 J</span></span></div>
+      <div class="step"><span class="sn">✓</span><span><b>الجواب: ε = 12 فولت ، W = 9 جول</b></span></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ الاختبار ============ -->
+<section id="quiz">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم السابع</span>
+    <h2>🎯 اختبار سريع — اختبر نفسك</h2>
+    <p>10 أسئلة من نمط الامتحان الوزاري. جاوب وانظر نتيجتك فوراً مع تصحيح كل سؤال.</p>
+  </div>
+  <div class="quiz-box reveal" id="quizBox"></div>
+</section>
+
+<!-- ============ بطاقات الحفظ ============ -->
+<section id="flash">
+  <div class="sec-head reveal">
+    <span class="kicker">القسم الثامن</span>
+    <h2>🃏 بطاقات الحفظ (فلاش كارد)</h2>
+    <p>اضغط على البطاقة لقلبها وترى اسم الرمز ووحدته — طريقة الصبوري للحفظ السريع.</p>
+  </div>
+  <div class="flash-zone reveal">
+    <div class="flash-counter" id="flashCounter">البطاقة 1 من 8</div>
+    <div class="flash" id="flashCard" onclick="this.classList.toggle('flipped')">
+      <div class="flash-inner">
+        <div class="flash-face flash-front"><span class="fg" id="ffG">Φ</span><small>اضغط لقلب البطاقة 🔄</small></div>
+        <div class="flash-face flash-back"><span class="fb" id="ffName">التدفق المغناطيسي</span><span class="fu" id="ffUnit">ويبر Wb</span><small id="ffLaw" style="color:rgba(255,255,255,.85)">Φ = B·A·cosθ</small></div>
+      </div>
+    </div>
+    <div class="flash-controls">
+      <button onclick="prevFlash()">⏮ السابق</button>
+      <button onclick="randFlash()">🔀 عشوائي</button>
+      <button onclick="nextFlash()">التالي ⏭</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="src">
+    ⚡ <b>معسكر الفصل الثاني — الحث الكهرومغناطيسي</b><br>
+    موقع مراجعة دراسي بتنسيق الصبوري لفيزياء السادس العلمي — مستوحى من منهج «المراجعة المركزة»<br>
+    الفيديو المرجعي: <a href="https://youtu.be/lGfcmkcQ2sE" target="_blank" rel="noopener">مراجعة جميع مسائل الفصل الثاني في محاضرة واحدة — أ. مؤيد سليم الزيدي</a><br>
+    بالتوفيق والنجاح للجميع 🌟 — جاهز للطباعة 🖨️
+  </p>
+</footer>
+
+<button id="top" title="العودة للأعلى">⬆</button>
+<script>
+/* ===== الوضع الليلي/النهاري ===== */
+const themeBtn=document.getElementById('themeBtn');
+const savedTheme=localStorage.getItem('phys-theme');
+if(savedTheme){document.documentElement.dataset.theme=savedTheme;themeBtn.textContent=savedTheme==='light'?'☀️':'🌙';}
+themeBtn.onclick=()=>{
+  const t=document.documentElement.dataset.theme==='light'?'dark':'light';
+  document.documentElement.dataset.theme=t;localStorage.setItem('phys-theme',t);
+  themeBtn.textContent=t==='light'?'☀️':'🌙';
+};
+
+/* ===== شريط التقدم ===== */
+const prog=document.getElementById('progress'),topBtn=document.getElementById('top');
+addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+  topBtn.classList.toggle('show',h.scrollTop>600);
+},{passive:true});
+topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* ===== ظهور العناصر عند التمرير ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ===== عدادات الغلاف ===== */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const el=e.target,target=+el.dataset.count,t0=performance.now();
+  (function tick(t){const p=Math.min((t-t0)/1200,1);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);})(t0);
+}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+/* ===== تمييز رابط التنقل النشط ===== */
+const secs=[...document.querySelectorAll('section[id],header[id]')];
+const navLinks=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{
+  const y=scrollY+140;let cur='';
+  secs.forEach(s=>{if(s.offsetTop<=y)cur=s.id;});
+  navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+
+/* ===== فتح/إغلاق: الرموز ===== */
+document.querySelectorAll('.sym').forEach(s=>s.addEventListener('click',()=>s.classList.toggle('open')));
+/* ===== فتح/إغلاق: الشروحات ===== */
+document.querySelectorAll('.topic .head').forEach(h=>h.addEventListener('click',()=>{
+  const t=h.closest('.topic');const wasOpen=t.classList.contains('open');
+  document.querySelectorAll('.topic.open').forEach(o=>o.classList.remove('open'));
+  if(!wasOpen)t.classList.add('open');
+}));
+/* ===== فتح/إغلاق: المسائل ===== */
+document.querySelectorAll('.sol .q').forEach(q=>q.addEventListener('click',()=>q.closest('.sol').classList.toggle('open')));
+
+/* ===== نسخ القوانين ===== */
+document.querySelectorAll('.law-card .copy').forEach(btn=>btn.addEventListener('click',e=>{
+  e.stopPropagation();
+  const f=btn.parentElement.textContent.replace('📋','').trim();
+  navigator.clipboard.writeText(f).then(()=>{btn.textContent='✓';setTimeout(()=>btn.textContent='📋',1200);});
+}));
+
+/* ===== الحاسبات ===== */
+const $=id=>document.getElementById(id);
+const fmt=(v,u)=>(+v.toPrecision(6)).toString()+' '+u;
+function calcFlux(){
+  const B=+$('fB').value,A=+$('fA').value,th=+$('fTh').value;
+  if(!B||!A){$('resFlux').textContent='أدخل B و A';return;}
+  $('resFlux').innerHTML='Φ = '+fmt(B*A*Math.cos(th*Math.PI/180),'Wb');
+}
+function calcFaraday(){
+  const N=+$('fN').value,dP=+$('fDPhi').value,dt=+$('fDt').value;
+  if(!N||!dt||(!dP&&dP!==0)){$('resFar').textContent='أدخل N و ΔΦ و Δt';return;}
+  $('resFar').innerHTML='|ε| = '+fmt(N*Math.abs(dP)/dt,'V');
+}
+function calcDynamo(){
+  const N=+$('dN').value,B=+$('dB').value,r=+$('dr').value,f=+$('df').value;
+  if(!N||!B||!r||!f){$('resDyn').textContent='أدخل جميع القيم';return;}
+  const A=Math.PI*Math.pow(r/100,2),w=2*Math.PI*f,em=N*B*A*w;
+  $('resDyn').innerHTML='εmax = '+fmt(em,'V')+'<small>| Vrms = '+fmt(em/Math.SQRT2,'V')+'</small>';
+}
+function calcTrans(){
+  const Vp=+$('tVp').value,Np=+$('tNp').value,Ns=+$('tNs').value;
+  if(!Vp||!Np||!Ns){$('resTr').textContent='أدخل Vp و Np و Ns';return;}
+  const Vs=Vp*Ns/Np;
+  $('resTr').innerHTML='Vs = '+fmt(Vs,'V')+'<small>| '+(Ns>Np?'محول رافع ⬆️':'محول خافض ⬇️')+'</small>';
+}
+function calcEnergy(){
+  const L=+$('wL').value,I=+$('wI').value;
+  if(!L||!I){$('resW').textContent='أدخل L و I';return;}
+  $('resW').innerHTML='W = '+fmt(0.5*L*I*I,'J');
+}
+function calcRms(){
+  const V=+$('rV').value;
+  if(!V){$('resRms').textContent='أدخل القيمة العظمى';return;}
+  $('resRms').innerHTML='Vrms = '+fmt(V/Math.SQRT2,'V');
+}
+['fB','fA','fTh'].forEach(i=>$(i).addEventListener('input',calcFlux));
+['fN','fDPhi','fDt'].forEach(i=>$(i).addEventListener('input',calcFaraday));
+['dN','dB','dr','df'].forEach(i=>$(i).addEventListener('input',calcDynamo));
+['tVp','tNp','tNs'].forEach(i=>$(i).addEventListener('input',calcTrans));
+['wL','wI'].forEach(i=>$(i).addEventListener('input',calcEnergy));
+$('rV').addEventListener('input',calcRms);
+
+/* ===== الاختبار ===== */
+const questions=[
+ {q:'وحدة التدفق المغناطيسي هي:',o:['التسلا','الويبر','الهنري','الهرتز'],a:1,e:'الفيض يقاس بالويبر Wb = T·m².'},
+ {q:'تكون ق.د.ك المستحثة صفراً عندما يكون مستوى الملف:',o:['موازياً للمجال','عمودياً على المجال','بزاوية 45°','لا شيء مما ذكر'],a:1,e:'عند العمود يكون التدفق أعظمياً ومعدل تغيره اللحظي صفراً فتكون ε = 0.'},
+ {q:'الإشارة السالبة في قانون فاراداي تعبر عن:',o:['قانون لينز','قانون أوم','قانون كولوم','قانون فاراداي الثاني'],a:0,e:'الإشارة السالبة تعبر عن اعتراض التيار المستحث للسبب المولد له (قانون لينز).'},
+ {q:'محول رافع يرفع الجهد 10 مرات، فإن تيار ثانويه:',o:['يساوي تيار الابتدائي','يقل 10 مرات','يزيد 10 مرات','يزداد بالضعف'],a:1,e:'التيار يتناسب عكسياً مع الجهد في المحول المثالي.'},
+ {q:'وحدة معامل المعاودة الذاتية هي:',o:['الويبر','الجول','الهنري','الفولت'],a:2,e:'معامل المعاودة الذاتية L يقاس بالهنري H.'},
+ {q:'يكون الفيض المغناطيسي النافذ خلال مساحة أعظمياً عندما تكون الزاوية θ =',o:['90°','60°','45°','0°'],a:3,e:'cos0° = 1 فتكون Φ = B·A أعظم قيمة.'},
+ {q:'الدينامو يحول الطاقة:',o:['الكهربائية إلى ميكانيكية','الميكانيكية إلى كهربائية','الكيميائية إلى ضوئية','الحرارية إلى نووية'],a:1,e:'الدينامو مولد: ميكانيكية ← كهربائية، والمحرك بالعكس.'},
+ {q:'ق.د.ك العظمى للدينامو تساوي:',o:['NBAω','NBAω·sin(ωt)','BA/ω','NΦt'],a:0,e:'εmax = N·B·A·ω وتحدث عندما sin(ωt) = 1.'},
+ {q:'أي مما يأتي لا يسبب نقص كفاءة المحول؟',o:['تسرب الفيض','تيار الفوكس','زيادة عدد اللفات','التخلف المغناطيسي'],a:2,e:'زيادة عدد اللفات لا تُعد من أسباب نقص الكفاءة.'},
+ {q:'الجهد المنزلي 220V يمثل:',o:['القيمة العظمى','القيمة الفعالة','قيمة متوسطة','قيمة لحظية'],a:1,e:'220V قيمة فعالة، والعظمى = 220√2 ≈ 311V.'}
+];
+let qi=0,score=0,answered=false;
+const box=document.getElementById('quizBox');
+const arabicLetters=['أ','ب','ج','د'];
+function renderQuiz(){
+  if(qi>=questions.length){
+    const pct=Math.round(score/questions.length*100);
+    let msg=pct===100?'ممتاز! أنت جاهز للوزاري 🏆':pct>=70?'جيد جداً! راجع أخطاءك فقط 💪':pct>=50?'لا بأس، راجع القوانين والملاحظات 📖':'أعد قراءة الشروحات ثم حاول مجدداً 🌱';
+    box.innerHTML='<div class="quiz-done"><div class="score">'+score+' / '+questions.length+'</div><p>نتيجتك '+pct+'% — '+msg+'</p><button onclick="resetQuiz()">🔄 إعادة الاختبار</button></div>';
+    return;
+  }
+  const Q=questions[qi];
+  box.innerHTML=
+   '<div class="q-meta"><span class="qn-count">سؤال '+(qi+1)+' من '+questions.length+' · نقاطك: '+score+'</span><div class="q-bar"><i style="width:'+(qi/questions.length*100)+'%"></i></div></div>'+
+   '<div class="quiz-q">'+Q.q+'</div>'+
+   '<div class="quiz-opts">'+Q.o.map((o,i)=>'<button onclick="answer('+i+')"><span class="ol">'+arabicLetters[i]+'</span>'+o+'</button>').join('')+'</div>'+
+   '<div id="qExp" style="margin-top:16px;color:var(--muted);font-size:.9rem;line-height:2"></div>';
+  answered=false;
+}
+function answer(i){
+  if(answered)return;answered=true;
+  const Q=questions[qi];const btns=box.querySelectorAll('.quiz-opts button');
+  btns.forEach((b,bi)=>{b.disabled=true;if(bi===Q.a)b.classList.add('ok');});
+  if(i===Q.a){score++;}else{btns[i].classList.add('bad');}
+  box.querySelector('.qn-count').textContent='سؤال '+(qi+1)+' من '+questions.length+' · نقاطك: '+score;
+  box.querySelector('.q-bar i').style.width=((qi+1)/questions.length*100)+'%';
+  document.getElementById('qExp').innerHTML=(i===Q.a?'✅ <b>صحيح!</b> ':'❌ <b>خطأ.</b> ')+Q.e;
+  setTimeout(()=>{qi++;renderQuiz();},2200);
+}
+function resetQuiz(){qi=0;score=0;renderQuiz();}
+renderQuiz();
+
+/* ===== بطاقات الحفظ ===== */
+const cards=[
+ {g:'Φ',n:'التدفق المغناطيسي',u:'ويبر Wb',l:'Φ = B·A·cosθ'},
+ {g:'B',n:'كثافة الفيض المغناطيسي',u:'تسلا T',l:'B = Φ/A·cosθ'},
+ {g:'ε',n:'القوة الدافعة المستحثة',u:'فولت V',l:'ε = -N·ΔΦ/Δt'},
+ {g:'ω',n:'السرعة الزاوية',u:'راديان/ثانية',l:'ω = 2πf'},
+ {g:'L',n:'المعاودة الذاتية',u:'هنري H',l:'ε = -L·ΔI/Δt'},
+ {g:'M',n:'المعاودة المتبادلة',u:'هنري H',l:'ε₂ = -M·ΔI₁/Δt'},
+ {g:'η',n:'كفاءة المحول',u:'نسبة %',l:'η = Ps/Pp × 100%'},
+ {g:'W',n:'الطاقة المخزنة',u:'جول J',l:'W = ½LI²'}
+];
+let ci=0;
+function showCard(i){
+  ci=(i+cards.length)%cards.length;const c=cards[ci];
+  const card=document.getElementById('flashCard');const wasFlipped=card.classList.contains('flipped');
+  card.classList.remove('flipped');
+  setTimeout(()=>{
+    document.getElementById('ffG').textContent=c.g;
+    document.getElementById('ffName').textContent=c.n;
+    document.getElementById('ffUnit').textContent=c.u;
+    document.getElementById('ffLaw').textContent=c.l;
+    document.getElementById('flashCounter').textContent='البطاقة '+(ci+1)+' من '+cards.length;
+  },wasFlipped?250:0);
+}
+function nextFlash(){showCard(ci+1);}
+function prevFlash(){showCard(ci-1);}
+function randFlash(){let r;do{r=Math.floor(Math.random()*cards.length);}while(r===ci&&cards.length>1);showCard(r);}
+
+/* ===== خلفية الجسيمات ===== */
+(function(){
+  const cv=document.getElementById('fx'),cx=cv.getContext('2d');
+  let W,H,pts=[];
+  function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;
+    pts=Array.from({length:Math.min(70,Math.floor(innerWidth/22))},()=>({
+      x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,r:Math.random()*1.8+.6
+    }));
+  }
+  resize();addEventListener('resize',resize);
+  (function loop(){
+    cx.clearRect(0,0,W,H);
+    const light=document.documentElement.dataset.theme==='light';
+    for(const p of pts){
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);
+      cx.fillStyle=light?'rgba(124,92,255,.35)':'rgba(124,92,255,.5)';cx.fill();
+    }
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+      const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(d<120){cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);
+        cx.strokeStyle=light?'rgba(0,180,220,'+(0.08*(1-d/120))+')':'rgba(0,212,255,'+(0.13*(1-d/120))+')';cx.stroke();}
+    }
+    requestAnimationFrame(loop);
+  })();
+})();
+</script>
+</body>
+</html>
